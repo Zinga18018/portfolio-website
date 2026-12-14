@@ -10,6 +10,11 @@
       "source": "/demos/backstory/popup.html",
       "destination": "/demos/backstory/popup/",
       "permanent": false
+    },
+    {
+      "source": "/evidence/agent-handoff-bench.html",
+      "destination": "/evidence/agent-handoff-bench/",
+      "permanent": false
     }
   ]
 }
