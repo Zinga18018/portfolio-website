@@ -1,7 +1,7 @@
 'use client'
 
 import { FiArrowUpRight, FiGithub } from 'react-icons/fi'
-import { projects } from '@/lib/data'
+import { aiEngineeringProjects, projects } from '@/lib/data'
 import { useReveal } from '@/lib/useReveal'
 
 export default function Projects() {
@@ -15,6 +15,26 @@ export default function Projects() {
           <p>Explore the code, results, and demos behind {projects.length} recent projects.</p>
           <a className="repo-jump" href="#github-projects">Browse the repository archive <FiArrowUpRight /></a>
         </div>
+        <section aria-labelledby="ai-engineering-title">
+          <h3 id="ai-engineering-title">AI Engineering</h3>
+          <div className="project-ledger">
+            {aiEngineeringProjects.map(project => (
+              <article key={project.number} className="project-row">
+                <span className="project-number">{project.number}</span>
+                <div className="project-main">
+                  <h3>{project.title}</h3>
+                  <p>{project.description}</p>
+                  <strong>{project.outcome}</strong>
+                  <div className="tags">{project.stack.map(item => <span key={item}>{item}</span>)}</div>
+                </div>
+                <div className="project-links">
+                  <a href={project.demo} target="_blank" rel="noreferrer">{project.demoLabel} <FiArrowUpRight /></a>
+                  <a href={project.github} target="_blank" rel="noreferrer"><FiGithub /> Source</a>
+                </div>
+              </article>
+            ))}
+          </div>
+        </section>
         <div className="project-ledger">
           {projects.map((project) => (
             <article key={project.number} id={`project-${project.number}`} className="project-row">
