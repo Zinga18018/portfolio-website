@@ -377,6 +377,9 @@ main>section+section{border-top:1px solid rgba(var(--edge),.22)}
 @media(max-width:600px){.atlas-radio:nth-of-type(1),.atlas-picker label:nth-of-type(1){grid-column:1;grid-row:1}.atlas-radio:nth-of-type(2),.atlas-picker label:nth-of-type(2){grid-column:2;grid-row:1}.atlas-radio:nth-of-type(3),.atlas-picker label:nth-of-type(3){grid-column:3;grid-row:1}.atlas-radio:nth-of-type(4),.atlas-picker label:nth-of-type(4){grid-column:1;grid-row:2}.atlas-radio:nth-of-type(5),.atlas-picker label:nth-of-type(5){grid-column:2;grid-row:2}}
 .repo-entry a{overflow-wrap:anywhere}@media(max-width:600px){.tagline span{white-space:normal}}@media(max-width:360px){.hero .h1{font-size:3rem}}
 </style>
+<style>
+.ai-projects{padding:0;margin:0 0 clamp(2rem,5vw,4rem)}.ai-projects h3{font-size:clamp(1.45rem,4vw,2rem);margin:.4rem 0 1rem}.ai-projects article{margin-bottom:.85rem}.ai-projects h4{font-size:clamp(1.05rem,3vw,1.35rem);line-height:1.35;margin:0 0 .5rem}.ai-projects .card-grid>div,.ai-projects aside{min-width:0}.ai-projects .go a{white-space:normal;overflow-wrap:anywhere}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -472,6 +475,27 @@ main>section+section{border-top:1px solid rgba(var(--edge),.22)}
         <h2 class="h2 r"><span class="g1">Selected</span><span class="g2">projects.</span></h2>
         <p class="lead r" style="--d:.15s">Start with research and evaluation, then explore the engineering and public-data work. Each project separates what was built, what was measured, and what remains unproven.</p>
       </div>
+
+      <section class="ai-projects" aria-labelledby="ai-projects-title"><p class="eyebrow">Engineering case studies</p><h3 id="ai-projects-title">AI Engineering</h3>
+        <article class="card brackets"><div class="card-grid">
+          <div><h4>Agent Handoff Bench</h4><p class="desc">Compare three handoff strategies on the same question-and-evidence fixtures: first result, verification alone, and verification with a bounded retry.</p><p class="note">The browser replays precomputed fixtures. Optional local Ollama support is documented; no live model score is reported.</p>
+          <ul class="pills"><li>Python</li><li>Agent evaluation</li><li>Fixture replay</li></ul></div>
+          <aside><div class="go"><a href="/evidence/agent-handoff-bench.html">Open fixture replay &gt;</a>
+          <a href="https://github.com/Zinga18018/agent-handoff-bench">Source &gt;</a></div></aside>
+        </div></article>
+        <article class="card brackets"><div class="card-grid">
+          <div><h4>RAG Evaluation and Deployment API</h4><p class="desc">A CPU-only extractive retrieval API with ranked passages, citations and abstention.</p><p class="note">On authored tests, 32 of 32 answerable queries retrieved a relevant source in the top three; 8 of 20 unanswerable queries still received an answer. Retrieval is not answer correctness.</p>
+          <ul class="pills"><li>Python</li><li>FastAPI</li><li>Retrieval evaluation</li></ul></div>
+          <aside><div class="go"><a href="https://github.com/Zinga18018/rag-evaluation-deployment-api/blob/main/outputs/EVALUATION_REPORT.md">Read development evaluation &gt;</a>
+          <a href="https://github.com/Zinga18018/rag-evaluation-deployment-api">Source &gt;</a></div></aside>
+        </div></article>
+        <article class="card brackets"><div class="card-grid">
+          <div><h4>Self-Healing Data Pipeline Agent</h4><p class="desc">Propose a bounded repair for malformed input, check it independently, and quarantine ambiguous records for human review.</p><p class="note">Verified on local fixtures and CI; the optional model path is not a production deployment.</p>
+          <ul class="pills"><li>Python</li><li>LangGraph</li><li>FastAPI</li></ul></div>
+          <aside><div class="go"><a href="https://github.com/Zinga18018/self-healing-pipeline/blob/main/docs/RESEARCH_REPORT.md">Read research report &gt;</a>
+          <a href="https://github.com/Zinga18018/self-healing-pipeline">Source &gt;</a></div></aside>
+        </div></article>
+      </section>
 
       <div class="stack">
         <article class="stack-item" id="women-safety" style="--i:0"><div class="card brackets">

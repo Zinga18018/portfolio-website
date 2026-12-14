@@ -12,6 +12,54 @@ export interface Project {
   videoPoster?: string
 }
 
+export const aiEngineeringProjects: Project[] = [
+  {
+    "number": "AI1",
+    "title": "Agent Handoff Bench",
+    "shortTitle": "Agent Handoff Bench",
+    "description": "Compare three handoff strategies on the same question-and-evidence fixtures: first result, verification alone, and verification with a bounded retry.",
+    "outcome": "The browser replays precomputed fixtures. Optional local Ollama support is documented; no live model score is reported.",
+    "stack": [
+      "Python",
+      "Agent evaluation",
+      "Fixture replay"
+    ],
+    "github": "https://github.com/Zinga18018/agent-handoff-bench",
+    "demo": "/evidence/agent-handoff-bench.html",
+    "demoLabel": "Open fixture replay"
+  },
+  {
+    "number": "AI2",
+    "title": "RAG Evaluation and Deployment API",
+    "shortTitle": "RAG Evaluation and Deployment API",
+    "description": "A CPU-only extractive retrieval API with ranked passages, citations and abstention.",
+    "outcome": "On authored tests, 32 of 32 answerable queries retrieved a relevant source in the top three; 8 of 20 unanswerable queries still received an answer. Retrieval is not answer correctness.",
+    "stack": [
+      "Python",
+      "FastAPI",
+      "Retrieval evaluation"
+    ],
+    "github": "https://github.com/Zinga18018/rag-evaluation-deployment-api",
+    "demo": "https://github.com/Zinga18018/rag-evaluation-deployment-api/blob/main/outputs/EVALUATION_REPORT.md",
+    "demoLabel": "Read development evaluation"
+  },
+  {
+    "number": "AI3",
+    "title": "Self-Healing Data Pipeline Agent",
+    "shortTitle": "Self-Healing Data Pipeline Agent",
+    "description": "Propose a bounded repair for malformed input, check it independently, and quarantine ambiguous records for human review.",
+    "outcome": "Verified on local fixtures and CI; the optional model path is not a production deployment.",
+    "stack": [
+      "Python",
+      "LangGraph",
+      "FastAPI"
+    ],
+    "github": "https://github.com/Zinga18018/self-healing-pipeline",
+    "demo": "https://github.com/Zinga18018/self-healing-pipeline/blob/main/docs/RESEARCH_REPORT.md",
+    "demoLabel": "Read research report"
+  }
+]
+
 export const projects: Project[] = [
   {
     number: '01',
